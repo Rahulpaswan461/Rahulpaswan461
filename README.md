@@ -9,9 +9,9 @@
 
 <p align="left"> <a href="https://twitter.com/rahulpaswa61922" target="blank"><img src="https://img.shields.io/twitter/follow/rahulpaswa61922?logo=twitter&style=for-the-badge" alt="rahulpaswa61922" /></a> </p>
 
-- 🌱 I’m currently learning **Node.js,React Native**
+- 🌱 I’m currently learning **Golang,AI/ML**
 
-- 💬 Ask me about **React,Java**
+- 💬 Ask me about **Nodejs,Java,React**
 
 - 📫 How to reach me **rahulpaswandoon@gmail.com**
 
