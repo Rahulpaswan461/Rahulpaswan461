@@ -32,7 +32,7 @@ I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also s
 ## Tech stack
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="34" alt="AWS" title="AWS">
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="34" height="34" alt="AWS" title="AWS">
   <img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-icon.svg" width="34" height="34" alt="BigQuery" title="BigQuery">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="34" height="34" alt="TypeScript" title="TypeScript">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="34" height="34" alt="Node.js" title="Node.js">
