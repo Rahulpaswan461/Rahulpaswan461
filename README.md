@@ -31,11 +31,23 @@ I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also s
 
 ## Tech stack
 
-**Backend:** TypeScript, Node.js, Express, NestJS, Java, Python  
-**Cloud & data:** AWS Lambda, API Gateway, S3, SQS, DynamoDB, BigQuery, PostgreSQL, MySQL  
-**Frontend & tooling:** React, Docker, GitHub Actions
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="34" alt="AWS" title="AWS">
+  <img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-icon.svg" width="34" height="34" alt="BigQuery" title="BigQuery">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="34" height="34" alt="TypeScript" title="TypeScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="34" height="34" alt="Node.js" title="Node.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="34" height="34" alt="Java" title="Java">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="34" height="34" alt="React" title="React">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="34" height="34" alt="Docker" title="Docker">
+</p>
 
-**Currently exploring:** Go and event-driven architecture on AWS.
+- **Cloud & data** — AWS Lambda, API Gateway, S3, SQS, DynamoDB, BigQuery, PostgreSQL, MySQL
+- **Backend** — TypeScript, Node.js, Express, NestJS, Java, Python
+- **Frontend & tooling** — React, Docker, GitHub Actions
+
+**Currently exploring** — Go and event-driven architecture on AWS.
 
 <p align="center">
   <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="210" alt="Animated illustration of a programmer at work">
