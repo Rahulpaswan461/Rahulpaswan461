@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.freepik.com/free-vector/hand-drawn-web-developers_23-2148819604.jpg?w=740" width="480" alt="Illustration of web developers working together">
+  <img src="./assets/terminal.gif" width="846" alt="Terminal showing Rahul Paswan's role, stack and projects, ending with: Hello! I'm busy shipping. Back soon.">
 </p>
 
 <h1 align="center">Rahul Paswan</h1>
@@ -15,15 +15,45 @@
 
 I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also ship projects that solve everyday problems, from booking a clinic appointment to finding a bookmark I forgot I saved.
 
+**Building in public** — I work on my own products alongside my job and share how it's going [on X](https://x.com/RahulPaswa61922).
+
 ## Projects
 
-| Project | What I built |
-| --- | --- |
-| [Healibrate](https://healibrate.com/) | Online appointment booking for clinics, with doctor availability, rescheduling, and email confirmations. |
-| [ReFound](https://chromewebstore.google.com/detail/hleeibidjedcneeafgjpgdbeifcfeool) | A Chrome extension that resurfaces forgotten bookmarks on your new tab. It runs on-device and requires no account. |
-| [Code Review Agent](https://code-review-agent-liart.vercel.app/) | An AI-assisted code reviewer that combines LangGraph and hybrid search to pull in relevant code context and generate structured feedback. |
+<table>
+  <tr>
+    <th width="34%">Project</th>
+    <th>What I built</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://healibrate.com/"><img src="./assets/healibrate.png" width="262" alt="Terminal window: picking a time slot and getting a booking confirmation"></a><br>
+      <a href="https://healibrate.com/"><strong>Healibrate</strong></a>
+    </td>
+    <td>Online appointment booking for clinics, with doctor availability, rescheduling, and email confirmations.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://chromewebstore.google.com/detail/hleeibidjedcneeafgjpgdbeifcfeool"><img src="./assets/refound.png" width="262" alt="Terminal window: a forgotten bookmark coming back on the new tab"></a><br>
+      <a href="https://chromewebstore.google.com/detail/hleeibidjedcneeafgjpgdbeifcfeool"><strong>ReFound</strong></a>
+    </td>
+    <td>A Chrome extension that resurfaces forgotten bookmarks on your new tab. It runs on-device and requires no account.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://code-review-agent-liart.vercel.app/"><img src="./assets/code-review-agent.png" width="262" alt="Terminal window: a code diff with a review comment"></a><br>
+      <a href="https://code-review-agent-liart.vercel.app/"><strong>Code Review Agent</strong></a>
+    </td>
+    <td>An AI-assisted code reviewer that combines LangGraph and hybrid search to pull in relevant code context and generate structured feedback.</td>
+  </tr>
+</table>
 
 ## Backend & cloud
+
+What I work on in my day job:
+
+<p>
+  <img src="./assets/day-job.png" width="846" alt="Terminal window summarising day job work: reports, notifications and queries">
+</p>
 
 - **Report exports:** Built a workflow that generates reports with AWS Lambda and delivers downloads through signed S3 URLs.
 - **Real-time notifications:** Built a notification flow using AWS Lambda, SQS, and WebSockets.
@@ -32,15 +62,7 @@ I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also s
 ## Tech stack
 
 <p>
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="34" height="34" alt="AWS" title="AWS">
-  <img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-icon.svg" width="34" height="34" alt="BigQuery" title="BigQuery">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="34" height="34" alt="TypeScript" title="TypeScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="34" height="34" alt="Node.js" title="Node.js">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" title="PostgreSQL">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="34" height="34" alt="Java" title="Java">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="34" height="34" alt="React" title="React">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="34" height="34" alt="Docker" title="Docker">
+  <img src="./assets/stack.png" width="846" alt="AWS, BigQuery, TypeScript, Node.js, PostgreSQL, Java, Python, React, Docker">
 </p>
 
 - **Cloud & data** — AWS Lambda, API Gateway, S3, SQS, DynamoDB, BigQuery, PostgreSQL, MySQL
@@ -48,7 +70,3 @@ I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also s
 - **Frontend & tooling** — React, Docker, GitHub Actions
 
 **Currently exploring** — Go and event-driven architecture on AWS.
-
-<p align="center">
-  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="210" alt="Animated illustration of a programmer at work">
-</p>
