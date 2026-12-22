@@ -15,9 +15,9 @@
 
 I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also ship projects that solve everyday problems, from booking a clinic appointment to finding a bookmark I forgot I saved.
 
-**Building in public** — I work on my own products alongside my job and share how it's going [on X](https://x.com/RahulPaswa61922).
+Building in public — I work on my own products alongside my job and share how it's going on X.
 
-## Projects
+Projects
 
 <table>
   <tr>
@@ -47,7 +47,7 @@ I build APIs, automate reporting on AWS, and optimize BigQuery queries. I also s
   </tr>
 </table>
 
-## Backend & cloud
+Backend & cloud
 
 What I work on in my day job:
 
@@ -55,18 +55,18 @@ What I work on in my day job:
   <img src="./assets/day-job.png" width="846" alt="Terminal window summarising day job work: reports, notifications and queries">
 </p>
 
-- **Report exports:** Built a workflow that generates reports with AWS Lambda and delivers downloads through signed S3 URLs.
-- **Real-time notifications:** Built a notification flow using AWS Lambda, SQS, and WebSockets.
-- **Query optimization:** Optimize BigQuery SQL used to power reports and data exports.
+Report exports: Built a workflow that generates reports with AWS Lambda and delivers downloads through signed S3 URLs.
+Real-time notifications: Built a notification flow using AWS Lambda, SQS, and WebSockets.
+Query optimization: Optimize BigQuery SQL used to power reports and data exports.
 
-## Tech stack
+Tech stack
 
 <p>
   <img src="./assets/stack.png" width="846" alt="AWS, BigQuery, TypeScript, Node.js, PostgreSQL, Java, Python, React, Docker">
 </p>
 
-- **Cloud & data** — AWS Lambda, API Gateway, S3, SQS, DynamoDB, BigQuery, PostgreSQL, MySQL
-- **Backend** — TypeScript, Node.js, Express, NestJS, Java, Python
-- **Frontend & tooling** — React, Docker, GitHub Actions
+Cloud & data — AWS Lambda, API Gateway, S3, SQS, DynamoDB, BigQuery, PostgreSQL, MySQL
+Backend — TypeScript, Node.js, Express, NestJS, Java, Python
+Frontend & tooling — React, Docker, GitHub Actions
 
-**Currently exploring** — Go and event-driven architecture on AWS.
+Currently exploring — Go and event-driven architecture on AWS.
